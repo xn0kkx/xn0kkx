@@ -1,27 +1,46 @@
 <h1 align="center">Lucas Turossi · @xn0kkx</h1>
 
-<h3 align="center">Security Engineer · DevSecOps · Exploit Dev</h3>
+<h3 align="center">Offensive Security · DevSecOps · Exploit Dev</h3>
+
+<p align="center">
+  <img src="assets/hacking.gif" width="200" alt="pixel-art hacker" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/xn0kkx/"><img src="https://img.shields.io/badge/Open_to-Remote-brightgreen?style=flat-square"/></a>
+  <img src="https://img.shields.io/badge/Location-Brazil-009c3b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Offensive_Security_+_Red_Team-red?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Certified-AWS-orange?style=flat-square"/>
+  <img src="https://img.shields.io/badge/DCPT-in_progress-blue?style=flat-square"/>
+</p>
 
 ###
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucas-turossi-675235201/"><img src="https://img.shields.io/badge/Open_to-Remote-brightgreen?style=flat-square"/></a>
-  <img src="https://img.shields.io/badge/Location-Brazil-009c3b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Focus-Security_Engineering_+_DevSecOps-red?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Certified-AWS_CCP-orange?style=flat-square"/>
-</p>
+## Who I am
+
+I am an offensive security professional who finds how systems, applications, and networks fail
+before real attackers do. **My edge is range** — I don't just discover vulnerabilities, I understand
+how environments are built, operated, monitored, attacked, and recovered.
 
 ###
 
 ## What I do
 
-I operate and harden production systems, and I research how they break. Two halves of the same job.
+I run **penetration tests, vulnerability assessments, and red team-style engagements** across web
+applications, APIs, and infrastructure. I map attack surface, exploit real weaknesses, then help
+teams prioritize and fix what actually matters.
 
-- **7+ years** running Linux/Cloud production for Brazilian enterprise clients (Madero, OAB, Ingresso Digital at CentralServer): thousands of servers, 99%+ uptime, on-call rotation, automation-first.
-- **Co-founder at Cyberforce Security** building an AI-assisted pentesting platform with autonomous LLM agents (FastAPI + Kubernetes + LiteLLM + RAG + MCP).
-- **Public exploit development**: PoC for [CVE-2017-14980](https://github.com/xn0kkx/Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980) — full reversing, shellcode, mitigation.
-- **AI tooling security research**: proof-of-concept attacks on LLM coding assistant runtimes ([ClaudeStealer](https://github.com/xn0kkx/ClaudeStealer)).
-- **Studying** towards DCPT (DESEC NPP course active) · AWS Certified Cloud Practitioner.
+- **Exploitation depth** — SSRF into cloud metadata, HTTP Host header attacks, and request smuggling
+  at the infra-application boundary.
+- **Crisis work** — incident investigation, malware and ransomware recovery, and hardening to stop
+  recurrence.
+- **Operator's range** — 7+ years across telecom networks, network operations, and administering
+  thousands of production servers (Linux, AWS, Kubernetes) for enterprise clients. I have lived both
+  sides, attacker and operator, so my findings are realistic and my recommendations are actually
+  shippable.
+- **Automation-first** — co-founder of **Cyberforce Security**, an AI-assisted pentesting platform
+  with autonomous LLM agents (FastAPI, PostgreSQL, Kubernetes, RAG, MCP), pairing offensive depth
+  with heavy automation to make security testing scalable.
 
 ###
 
@@ -69,22 +88,23 @@ I operate and harden production systems, and I research how they break. Two halv
 
 ## Featured Work
 
-### Security research & exploits
-- **[Exploit_Sync_Breeze CVE-2017-14980](https://github.com/xn0kkx/Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980)** — Public PoC: stack-based buffer overflow in Sync Breeze Enterprise 10.0.28 (`/login` `username` parameter). Reversing, shellcode, reproduction.
-- **[ClaudeStealer](https://github.com/xn0kkx/ClaudeStealer)** — Research on attack surface in LLM coding assistant runtimes.
+### Exploit development & security research
+- **[CVE-2026-31431 · CopyFail Linux Kernel LPE](https://github.com/xn0kkx/CVE-2026-31431_CopyFail_LinuxKernel_LPE)** — Educational rewrite of the Copy Fail PoC: Linux kernel local privilege escalation via `algif_aead` in-place crypto + `splice()` page-cache write.
+- **[Exploit_Sync_Breeze · CVE-2017-14980](https://github.com/xn0kkx/Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980)** — Public PoC: stack-based buffer overflow in Sync Breeze Enterprise 10.0.28 (`/login` `username` parameter). Reversing, shellcode, reproduction.
+- **[ClaudeStealer](https://github.com/xn0kkx/ClaudeStealer)** — Research on the attack surface of LLM coding-assistant runtimes.
 
 ### Offensive tooling (where infra meets attack)
-- **[SSH_C2C](https://github.com/xn0kkx/SSH_C2C)** — Command-and-control over SSH protocol, multi-host orchestration.
+- **[SSH_C2C](https://github.com/xn0kkx/SSH_C2C)** — Command-and-control over the SSH protocol, multi-host orchestration.
 - **[CNPJHarvest](https://github.com/xn0kkx/CNPJHarvest)** — Brazilian corporate OSINT pipeline.
 - **[ShinobiRecon](https://github.com/xn0kkx/ShinobiRecon)** — Reconnaissance automation.
 
 ### Infrastructure & DevSecOps
-- **[SysAdmin-Toolkit](https://github.com/xn0kkx/SysAdmin-Toolkit)** — Linux automation for provisioning, hardening, monitoring.
-- **terraform-security-baseline** — _publishing this week_ · Hardened AWS baseline (IAM least-privilege, S3 SSE-KMS, CloudTrail, security groups, KMS rotation) with `tfsec` + `checkov` CI.
-- **k8s-security-hardening** — _publishing this week_ · Pod Security Standards, NetworkPolicies, OPA Gatekeeper, Falco rules, Cosign verification.
+- **[SysAdmin-Toolkit](https://github.com/xn0kkx/SysAdmin-Toolkit)** — Linux automation for provisioning, hardening, and monitoring.
+- **[terraform-security-baseline](https://github.com/xn0kkx/terraform-security-baseline)** — Hardened AWS baseline (IAM least-privilege, S3 SSE-KMS, CloudTrail, security groups, KMS rotation) with `tfsec` + `checkov` CI.
+- **[k8s-security-hardening](https://github.com/xn0kkx/k8s-security-hardening)** — Pod Security Standards, NetworkPolicies, OPA Gatekeeper, Falco rules, Cosign verification.
 
 ### Studies & content
-- **[DCPT-Studies-Notes](https://github.com/xn0kkx/DCPT-Studies-Notes)** — Public study log for DESEC Certified Pentester.
+- **[DCPT-Studies-Notes](https://github.com/xn0kkx/DCPT-Studies-Notes)** — Public study log for the DESEC Certified Pentester.
 
 ###
 
@@ -104,7 +124,7 @@ I operate and harden production systems, and I research how they break. Two halv
 ## Contact
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/lucas-turossi-675235201/" target="_blank">
+  <a href="https://www.linkedin.com/in/xn0kkx/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin" />
   </a>
   <a href="https://x.com/xn0kkx" target="_blank">
@@ -123,5 +143,5 @@ I operate and harden production systems, and I research how they break. Two halv
 </p>
 
 <p align="center">
-  <em>Open to remote Security Engineer / DevSecOps / AppSec / AI Security roles · US/EU overlap · Brazil-based</em>
+  <em>Open to remote Penetration Testing · Red Team · Offensive Security · AI Security roles · AWS Certified · DCPT in progress · Fluent English · US/EU overlap · Brazil-based</em>
 </p>
