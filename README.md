@@ -26,21 +26,20 @@ how environments are built, operated, monitored, attacked, and recovered.
 
 ## What I do
 
-I run **penetration tests, vulnerability assessments, and red team-style engagements** across web
-applications, APIs, and infrastructure. I map attack surface, exploit real weaknesses, then help
-teams prioritize and fix what actually matters.
+I run security assessments and red team-style engagements across applications, systems, and networks.
+I find real weaknesses before attackers do, then help teams prioritize and fix what actually matters.
 
-- **Exploitation depth** — SSRF into cloud metadata, HTTP Host header attacks, and request smuggling
-  at the infra-application boundary.
-- **Crisis work** — incident investigation, malware and ransomware recovery, and hardening to stop
-  recurrence.
-- **Operator's range** — 7+ years across telecom networks, network operations, and administering
-  thousands of production servers (Linux, AWS, Kubernetes) for enterprise clients. I have lived both
-  sides, attacker and operator, so my findings are realistic and my recommendations are actually
-  shippable.
-- **Automation-first** — co-founder of **Cyberforce Security**, an AI-assisted pentesting platform
-  with autonomous LLM agents (FastAPI, PostgreSQL, Kubernetes, RAG, MCP), pairing offensive depth
-  with heavy automation to make security testing scalable.
+- **Offensive (red team)** — I test how applications, networks, and infrastructure can be broken, and
+  turn that into clear, prioritized risk that teams can act on.
+- **Defensive (blue team)** — I help detect, investigate, and respond to threats, and harden
+  environments so the same problem doesn't happen twice.
+- **Crisis response** — incident investigation and recovery, bringing compromised environments back to
+  a safe and stable state.
+- **Operator's range** — 7+ years running and securing large production environments for enterprise
+  clients. I have lived both sides, attacker and defender, so my findings are realistic and my
+  recommendations are actually shippable.
+- **Automation-first** — co-founder of **Cyberforce Security**, building tools that make security
+  testing faster and more scalable.
 
 ###
 
@@ -111,8 +110,8 @@ teams prioritize and fix what actually matters.
 ## Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xn0kkx&theme=tokyonight" height="200"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xn0kkx&theme=tokyonight" height="200"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xn0kkx&theme=2077" height="200"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xn0kkx&theme=2077" height="200"/>
 </div>
 
 <div align="center">
