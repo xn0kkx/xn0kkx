@@ -1,7 +1,7 @@
 ### Lucas Turossi · @xn0kkx
 
 <p align="center">
-  <img src="assets/terminal.svg" width="680" alt="Terminal card: whoami output reading role CTO at BetLogic and Empyrial, focus architecture/security/code/infra, core Next.js/Python/Rust, infra AWS/Cloudflare/Docker/Kubernetes/Terraform, mode solving problems end to end">
+  <img src="assets/terminal.svg" width="680" alt="Terminal card: whoami output reading role CTO at BetLogic and Empyrial, focus architecture/security/code/infra, core Next.js/Python/Rust, AI with LLMs, agents, RAG, MCP and LLM security, infra AWS/Cloudflare/Docker/Kubernetes/Terraform, mode solving problems end to end">
 </p>
 
 I'm Lucas, CTO at [BetLogic](https://betlogicplay.com) and [Empyrial](https://empyrial.com.br).
@@ -14,12 +14,17 @@ as how they work.
 - **Architecture** — multi-tenant platforms, with decisions written down.
 - **Security** — an attacker's view from the design stage, not only at the end.
 - **Code** — Next.js for product, Python for automation and AI, Rust where performance and safety matter.
+- **AI & LLMs** — agents, RAG, MCP and local models, with LLM security treated as part of the design.
 - **Infra** — reproducible environments with Terraform and Ansible, built to be recovered.
 
 ### Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,ts,python,rust,fastapi,postgres,redis,docker,kubernetes,terraform,aws,cloudflare&theme=dark&perline=6" alt="Stack: Next.js, TypeScript, Python, Rust, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, Terraform, AWS, Cloudflare">
+</p>
+
+<p align="center">
+  <code>LLMs</code> · <code>AI agents</code> · <code>RAG</code> · <code>MCP</code> · <code>LangGraph</code> · <code>pgvector</code> · <code>Qdrant</code> · <code>LLM security</code>
 </p>
 
 ### Projects

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-labelledby="t d">
   <title id="t">n0kk@github</title>
-  <desc id="d">CTO at BetLogic and Empyrial. Focus: architecture, security, code and infrastructure. Core: Next.js, Python, Rust. Infra: AWS, Cloudflare, Docker, Kubernetes, Terraform. Mode: solving problems end to end.</desc>
+  <desc id="d">CTO at BetLogic and Empyrial. Focus: architecture, security, code and infrastructure. Core: Next.js, Python, Rust. AI: LLMs, agents, RAG, MCP, LLM security. Infra: AWS, Cloudflare, Docker, Kubernetes, Terraform. Mode: solving problems end to end.</desc>
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 17px; fill: #e6edf3; }
     .k { fill: #00f0ff; font-weight: 700; }
@@ -10,7 +10,7 @@
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .c { animation: none; } }
   </style>
-  <rect x="1" y="1" width="678" height="328" rx="12" fill="#0d1117" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="1" y="1" width="678" height="358" rx="12" fill="#0d1117" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="2"/>
   <path d="M1 40H679" stroke="#30363d"/>
   <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
   <circle cx="45" cy="21" r="6" fill="#ffbd2e"/>
@@ -21,10 +21,11 @@
   <text x="28" y="112" class="k">Role</text><text x="130" y="112">CTO @ BetLogic · Empyrial</text>
   <text x="28" y="142" class="k">Focus</text><text x="130" y="142">architecture · security · code · infra</text>
   <text x="28" y="172" class="k">Core</text><text x="130" y="172">Next.js · Python · Rust</text>
-  <text x="28" y="202" class="k">Infra</text><text x="130" y="202">AWS · Cloudflare · Docker · Kubernetes · Terraform</text>
-  <text x="28" y="232" class="k">Mode</text><text x="130" y="232">solving problems end to end</text>
+  <text x="28" y="202" class="k">AI</text><text x="130" y="202">LLMs · agents · RAG · MCP · LLM security</text>
+  <text x="28" y="232" class="k">Infra</text><text x="130" y="232">AWS · Cloudflare · Docker · Kubernetes · Terraform</text>
+  <text x="28" y="262" class="k">Mode</text><text x="130" y="262">solving problems end to end</text>
 
-  <path d="M28 258H652" stroke="#30363d" stroke-dasharray="4 4"/>
-  <text x="28" y="298"><tspan class="p">$</tspan> </text>
-  <rect class="c" x="50" y="282" width="10" height="20"/>
+  <path d="M28 288H652" stroke="#30363d" stroke-dasharray="4 4"/>
+  <text x="28" y="328"><tspan class="p">$</tspan> </text>
+  <rect class="c" x="50" y="312" width="10" height="20"/>
 </svg>
