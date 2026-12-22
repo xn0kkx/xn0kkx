@@ -1,146 +1,69 @@
-<h1 align="center">Lucas Turossi · @xn0kkx</h1>
-
-<h3 align="center">Offensive Security · DevSecOps · Exploit Dev</h3>
+### Lucas Turossi · @xn0kkx
 
 <p align="center">
-  <img src="assets/hacking.gif" width="200" alt="pixel-art hacker" />
+  <img src="assets/terminal.svg" width="680" alt="Terminal card: whoami output reading role CTO at BetLogic and Empyrial, focus architecture/security/code/infra, core Next.js/Python/Rust, infra AWS/Cloudflare/Docker/Kubernetes/Terraform, mode solving problems end to end">
+</p>
+
+I'm Lucas, CTO at [BetLogic](https://betlogicplay.com) and [Empyrial](https://empyrial.com.br).
+**I solve problems**: I design the system, write the code, run the infrastructure and secure all of
+it. I came up through networks, cloud and offensive security, so I plan for how things break as well
+as how they work.
+
+### How I think
+
+- **Architecture** — multi-tenant platforms, with decisions written down.
+- **Security** — an attacker's view from the design stage, not only at the end.
+- **Code** — Next.js for product, Python for automation and AI, Rust where performance and safety matter.
+- **Infra** — reproducible environments with Terraform and Ansible, built to be recovered.
+
+### Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,ts,python,rust,fastapi,postgres,redis,docker,kubernetes,terraform,aws,cloudflare&theme=dark&perline=6" alt="Stack: Next.js, TypeScript, Python, Rust, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, Terraform, AWS, Cloudflare">
+</p>
+
+### Projects
+
+**Engineering**
+- [Omnicrab](https://github.com/xn0kkx/Omnicrab) — Rust TUI to chat with, compare and orchestrate many AI accounts and local models, with encrypted storage in PostgreSQL.
+- [RustBuilder](https://github.com/xn0kkx/RustBuilder) — Rust build orchestrator that generates a per-build PGP keypair and delivers artifacts over mTLS.
+- [Musashi](https://github.com/xn0kkx/Musashi) — Python experiment in controlling a Debian VM by hand gesture.
+- [SysAdmin-Toolkit](https://github.com/xn0kkx/SysAdmin-Toolkit) — Linux automation for provisioning, hardening and monitoring.
+
+**Security research**
+- [CVE-2026-31431_CopyFail_LinuxKernel_LPE](https://github.com/xn0kkx/CVE-2026-31431_CopyFail_LinuxKernel_LPE) — educational rewrite of a PoC for a known Linux kernel privilege-escalation bug.
+- [Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980](https://github.com/xn0kkx/Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980) — PoC for a known buffer overflow.
+- [ClaudeStealer](https://github.com/xn0kkx/ClaudeStealer) — research on the attack surface of LLM coding-assistant runtimes.
+- [SSH_C2C](https://github.com/xn0kkx/SSH_C2C) — command and control over SSH, multi-host orchestration.
+
+### Activity
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/xn0kkx/"><img src="https://img.shields.io/badge/Open_to-Remote-brightgreen?style=flat-square"/></a>
-  <img src="https://img.shields.io/badge/Location-Brazil-009c3b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Focus-Offensive_Security_+_Red_Team-red?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Certified-AWS-orange?style=flat-square"/>
-  <img src="https://img.shields.io/badge/DCPT-in_progress-blue?style=flat-square"/>
+  <img src="profile/streak.svg" width="59%" alt="GitHub contribution streak stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xn0kkx&theme=2077" width="40%" alt="Most used languages by commits">
 </p>
 
-###
+### Contact
 
-## Who I am
-
-I am an offensive security professional who finds how systems, applications, and networks fail
-before real attackers do. **My edge is range** — I don't just discover vulnerabilities, I understand
-how environments are built, operated, monitored, attacked, and recovered.
-
-###
-
-## What I do
-
-I run security assessments and red team-style engagements across applications, systems, and networks.
-I find real weaknesses before attackers do, then help teams prioritize and fix what actually matters.
-
-- **Offensive (red team)** — I test how applications, networks, and infrastructure can be broken, and
-  turn that into clear, prioritized risk that teams can act on.
-- **Defensive (blue team)** — I help detect, investigate, and respond to threats, and harden
-  environments so the same problem doesn't happen twice.
-- **Crisis response** — incident investigation and recovery, bringing compromised environments back to
-  a safe and stable state.
-- **Operator's range** — 7+ years running and securing large production environments for enterprise
-  clients. I have lived both sides, attacker and defender, so my findings are realistic and my
-  recommendations are actually shippable.
-- **Automation-first** — co-founder of **Cyberforce Security**, building tools that make security
-  testing faster and more scalable.
-
-###
-
-## Stack
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="aws" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="terraform" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" alt="ansible" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-line.svg" height="40" alt="jenkins" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="github actions" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="40" alt="grafana" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" alt="nginx" />
-</div>
-
-**Security tooling:** `Burp Suite` · `Metasploit` · `Nmap` · `Wireshark` · `ProjectDiscovery (subfinder/httpx/nuclei)` · `ffuf` · `BloodHound` · `Wazuh` · `SonarQube` · `Snyk`
-
-**Methodologies:** `OWASP Top 10` · `OWASP API Top 10` · `MITRE ATT&CK` · `Cyber Kill Chain` · `Diamond Model` · `PortSwigger Academy`
-
-###
-
-## Featured Work
-
-### Exploit development & security research
-- **[CVE-2026-31431 · CopyFail Linux Kernel LPE](https://github.com/xn0kkx/CVE-2026-31431_CopyFail_LinuxKernel_LPE)** — Educational rewrite of the Copy Fail PoC: Linux kernel local privilege escalation via `algif_aead` in-place crypto + `splice()` page-cache write.
-- **[Exploit_Sync_Breeze · CVE-2017-14980](https://github.com/xn0kkx/Exploit_Sync_Breeze_v10.0.28_CVE-2017-14980)** — Public PoC: stack-based buffer overflow in Sync Breeze Enterprise 10.0.28 (`/login` `username` parameter). Reversing, shellcode, reproduction.
-- **[ClaudeStealer](https://github.com/xn0kkx/ClaudeStealer)** — Research on the attack surface of LLM coding-assistant runtimes.
-
-### Offensive tooling (where infra meets attack)
-- **[SSH_C2C](https://github.com/xn0kkx/SSH_C2C)** — Command-and-control over the SSH protocol, multi-host orchestration.
-- **[CNPJHarvest](https://github.com/xn0kkx/CNPJHarvest)** — Brazilian corporate OSINT pipeline.
-- **[ShinobiRecon](https://github.com/xn0kkx/ShinobiRecon)** — Reconnaissance automation.
-
-### Infrastructure & DevSecOps
-- **[SysAdmin-Toolkit](https://github.com/xn0kkx/SysAdmin-Toolkit)** — Linux automation for provisioning, hardening, and monitoring.
-- **[terraform-security-baseline](https://github.com/xn0kkx/terraform-security-baseline)** — Hardened AWS baseline (IAM least-privilege, S3 SSE-KMS, CloudTrail, security groups, KMS rotation) with `tfsec` + `checkov` CI.
-- **[k8s-security-hardening](https://github.com/xn0kkx/k8s-security-hardening)** — Pod Security Standards, NetworkPolicies, OPA Gatekeeper, Falco rules, Cosign verification.
-
-### Studies & content
-- **[DCPT-Studies-Notes](https://github.com/xn0kkx/DCPT-Studies-Notes)** — Public study log for the DESEC Certified Pentester.
-
-###
-
-## Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xn0kkx&theme=2077" height="200"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xn0kkx&theme=2077" height="200"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xn0kkx&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph"/>
-</div>
-
-###
-
-## Contact
-
-<div align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/xn0kkx/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin" />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
   </a>
   <a href="https://x.com/xn0kkx" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter" />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="X (Twitter)" />
   </a>
   <a href="https://discord.com/users/687705571834462221" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord" />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="Discord" />
   </a>
   <a href="https://tryhackme.com/p/N0KK" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/tryhackme/default.svg" width="52" height="40" alt="tryhackme" />
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/tryhackme/default.svg" width="52" height="40" alt="TryHackMe" />
   </a>
-</div>
+</p>
 
 <p align="center">
   <strong>Email:</strong> lturossi at proton dot me · <strong>GitHub:</strong> @xn0kkx
-</p>
-
-<p align="center">
-  <em>Open to remote Penetration Testing · Red Team · Offensive Security · AI Security roles · AWS Certified · DCPT in progress · Fluent English · US/EU overlap · Brazil-based</em>
 </p>
